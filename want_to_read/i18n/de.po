@@ -1,0 +1,152 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Want to read\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "A list of series you don't have yet: from recommendations, or found on AniList and MangaBaka. One that turns up in your library leaves the list and becomes Plan to read."
+msgstr "Eine Liste von Serien, die Sie noch nicht haben: aus den Empfehlungen oder auf AniList und MangaBaka gefunden. Taucht eine in Ihrer Bibliothek auf, verlässt sie die Liste und wird zu „Geplant“."
+
+msgid "A series to want needs a title"
+msgstr "Die Serie braucht einen Titel"
+
+msgid "A series to want needs its AniList or MangaBaka id"
+msgstr "Die Serie braucht ihre AniList- oder MangaBaka-ID"
+
+msgid "A title, or an AniList or MangaBaka address"
+msgstr "Ein Titel oder eine AniList- oder MangaBaka-Adresse"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Added"
+msgstr "Hinzugefügt"
+
+msgid "Address"
+msgstr "Adresse"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Cancelled"
+msgstr "Abgebrochen"
+
+msgid "Chapters"
+msgstr "Kapitel"
+
+msgid "Export as CSV"
+msgstr "Als CSV exportieren"
+
+msgid "Find a series to add"
+msgstr "Eine Serie zum Hinzufügen finden"
+
+msgid "Finished"
+msgstr "Abgeschlossen"
+
+msgid "Hiatus"
+msgstr "Pausiert"
+
+msgid "In your library"
+msgstr "In deiner Bibliothek"
+
+msgid "It's in your library already"
+msgstr "Sie ist schon in Ihrer Bibliothek"
+
+msgid "Keeps your list in MangaVibe's database"
+msgstr "Speichert Ihre Liste in der Datenbank von MangaVibe"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "No cover"
+msgstr "Kein Cover"
+
+msgid "Not on your list"
+msgstr "Nicht auf Ihrer Liste"
+
+msgid "Not yet released"
+msgstr "Noch nicht erschienen"
+
+msgid "Nothing found."
+msgstr "Nichts gefunden."
+
+msgid "Nothing on it yet."
+msgstr "Noch nichts darauf."
+
+msgid "On your list"
+msgstr "Auf Ihrer Liste"
+
+msgid "Only web addresses"
+msgstr "Nur Webadressen"
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Recently added"
+msgstr "Kürzlich hinzugefügt"
+
+msgid "Releasing"
+msgstr "Laufend"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Search"
+msgstr "Suche"
+
+msgid "Searches AniList and MangaBaka when you look for a series to add"
+msgstr "Durchsucht AniList und MangaBaka, wenn Sie eine Serie zum Hinzufügen suchen"
+
+msgid "Series you don't have yet. Add them here or from the recommendations at the end of a series page. When one turns up in your library it leaves the list and goes on Plan to read."
+msgstr "Serien, die Sie noch nicht haben. Fügen Sie sie hier oder über die Empfehlungen am Ende einer Serienseite hinzu. Taucht eine in Ihrer Bibliothek auf, verlässt sie die Liste und kommt zu „Geplant“."
+
+msgid "Sort"
+msgstr "Sortieren"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Take {title} off the list"
+msgstr "{title} von der Liste nehmen"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Try again"
+msgstr "Erneut versuchen"
+
+msgid "Volumes"
+msgstr "Bände"
+
+msgid "Want to read"
+msgstr "Möchte ich lesen"
+
+msgid "Want to read: series you don't have yet, from recommendations or found on AniList and MangaBaka"
+msgstr "Möchte ich lesen: Serien, die Sie noch nicht haben, aus Empfehlungen oder auf AniList und MangaBaka gefunden"
+
+msgid "{n} chapter"
+msgid_plural "{n} chapters"
+msgstr[0] "{n} Kapitel"
+msgstr[1] "{n} Kapitel"
+
+msgid "{n} series on your list"
+msgid_plural "{n} series on your list"
+msgstr[0] "{n} Serie auf Ihrer Liste"
+msgstr[1] "{n} Serien auf Ihrer Liste"
+
+msgid "{n} volume"
+msgid_plural "{n} volumes"
+msgstr[0] "{n} Band"
+msgstr[1] "{n} Bände"
+
+msgid "{site}: an answer of an unexpected shape"
+msgstr "{site}: eine Antwort in unerwarteter Form"
+
+msgid "{title} is in your library now: on Plan to read"
+msgstr "{title} ist jetzt in Ihrer Bibliothek: unter „Geplant“"
+
+msgid "{title} is on your Want to read list"
+msgstr "{title} steht auf Ihrer Liste „Möchte ich lesen“"

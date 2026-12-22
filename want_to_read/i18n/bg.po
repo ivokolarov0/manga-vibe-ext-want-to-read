@@ -1,0 +1,152 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Want to read\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "A list of series you don't have yet: from recommendations, or found on AniList and MangaBaka. One that turns up in your library leaves the list and becomes Plan to read."
+msgstr "Списък с поредици, които още нямате: от препоръките или намерени в AniList и MangaBaka. Щом някоя се появи в библиотеката ви, излиза от списъка и става „За четене“."
+
+msgid "A series to want needs a title"
+msgstr "Поредицата трябва да има заглавие"
+
+msgid "A series to want needs its AniList or MangaBaka id"
+msgstr "Поредицата трябва да има номер в AniList или MangaBaka"
+
+msgid "A title, or an AniList or MangaBaka address"
+msgstr "Заглавие или адрес от AniList или MangaBaka"
+
+msgid "Add"
+msgstr "Добави"
+
+msgid "Added"
+msgstr "Добавени"
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "Cancelled"
+msgstr "Прекратена"
+
+msgid "Chapters"
+msgstr "Глави"
+
+msgid "Export as CSV"
+msgstr "Изнеси като CSV"
+
+msgid "Find a series to add"
+msgstr "Намерете поредица за добавяне"
+
+msgid "Finished"
+msgstr "Завършена"
+
+msgid "Hiatus"
+msgstr "В пауза"
+
+msgid "In your library"
+msgstr "Във вашата библиотека"
+
+msgid "It's in your library already"
+msgstr "Вече е в библиотеката ви"
+
+msgid "Keeps your list in MangaVibe's database"
+msgstr "Пази списъка ви в базата данни на MangaVibe"
+
+msgid "Loading…"
+msgstr "Зареждане…"
+
+msgid "No cover"
+msgstr "Няма корица"
+
+msgid "Not on your list"
+msgstr "Не е в списъка ви"
+
+msgid "Not yet released"
+msgstr "Още не е излязла"
+
+msgid "Nothing found."
+msgstr "Нищо не е намерено."
+
+msgid "Nothing on it yet."
+msgstr "Още няма нищо в него."
+
+msgid "On your list"
+msgstr "В списъка ви"
+
+msgid "Only web addresses"
+msgstr "Само уеб адреси"
+
+msgid "Open"
+msgstr "Отвори"
+
+msgid "Recently added"
+msgstr "Наскоро добавени"
+
+msgid "Releasing"
+msgstr "Излиза"
+
+msgid "Remove"
+msgstr "Премахни"
+
+msgid "Search"
+msgstr "Търсене"
+
+msgid "Searches AniList and MangaBaka when you look for a series to add"
+msgstr "Търси в AniList и MangaBaka, когато търсите поредица за добавяне"
+
+msgid "Series you don't have yet. Add them here or from the recommendations at the end of a series page. When one turns up in your library it leaves the list and goes on Plan to read."
+msgstr "Поредици, които още нямате. Добавете ги тук или от препоръките в края на страницата на поредица. Щом някоя се появи в библиотеката ви, излиза от списъка и отива в „За четене“."
+
+msgid "Sort"
+msgstr "Подредба"
+
+msgid "Status"
+msgstr "Състояние"
+
+msgid "Take {title} off the list"
+msgstr "Махане на {title} от списъка"
+
+msgid "Title"
+msgstr "Заглавие"
+
+msgid "Try again"
+msgstr "Опитай отново"
+
+msgid "Volumes"
+msgstr "Томове"
+
+msgid "Want to read"
+msgstr "Искам да прочета"
+
+msgid "Want to read: series you don't have yet, from recommendations or found on AniList and MangaBaka"
+msgstr "Искам да прочета: серии, които още нямате, от препоръките или намерени в AniList и MangaBaka"
+
+msgid "{n} chapter"
+msgid_plural "{n} chapters"
+msgstr[0] "{n} глава"
+msgstr[1] "{n} глави"
+
+msgid "{n} series on your list"
+msgid_plural "{n} series on your list"
+msgstr[0] "{n} поредица в списъка ви"
+msgstr[1] "{n} поредици в списъка ви"
+
+msgid "{n} volume"
+msgid_plural "{n} volumes"
+msgstr[0] "{n} том"
+msgstr[1] "{n} тома"
+
+msgid "{site}: an answer of an unexpected shape"
+msgstr "{site}: отговор в неочакван вид"
+
+msgid "{title} is in your library now: on Plan to read"
+msgstr "{title} вече е в библиотеката ви: в „За четене“"
+
+msgid "{title} is on your Want to read list"
+msgstr "{title} е в списъка ви „Искам да прочета“"

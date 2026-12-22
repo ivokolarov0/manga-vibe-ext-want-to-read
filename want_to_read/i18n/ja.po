@@ -1,0 +1,149 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Want to read\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "A list of series you don't have yet: from recommendations, or found on AniList and MangaBaka. One that turns up in your library leaves the list and becomes Plan to read."
+msgstr "まだ持っていないシリーズのリスト。おすすめから、または AniList と MangaBaka で探して追加します。ライブラリに入ったシリーズはリストから外れ、「読む予定」になります。"
+
+msgid "A series to want needs a title"
+msgstr "シリーズにはタイトルが必要です"
+
+msgid "A series to want needs its AniList or MangaBaka id"
+msgstr "シリーズには AniList か MangaBaka の ID が必要です"
+
+msgid "A title, or an AniList or MangaBaka address"
+msgstr "タイトル、または AniList か MangaBaka のアドレス"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Added"
+msgstr "追加日"
+
+msgid "Address"
+msgstr "アドレス"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Cancelled"
+msgstr "打ち切り"
+
+msgid "Chapters"
+msgstr "話数"
+
+msgid "Export as CSV"
+msgstr "CSV でエクスポート"
+
+msgid "Find a series to add"
+msgstr "追加するシリーズを探す"
+
+msgid "Finished"
+msgstr "完結"
+
+msgid "Hiatus"
+msgstr "休載中"
+
+msgid "In your library"
+msgstr "ライブラリにあり"
+
+msgid "It's in your library already"
+msgstr "すでにライブラリにあります"
+
+msgid "Keeps your list in MangaVibe's database"
+msgstr "リストを MangaVibe のデータベースに保存します"
+
+msgid "Loading…"
+msgstr "読み込み中…"
+
+msgid "No cover"
+msgstr "表紙がありません"
+
+msgid "Not on your list"
+msgstr "リストにありません"
+
+msgid "Not yet released"
+msgstr "未刊行"
+
+msgid "Nothing found."
+msgstr "見つかりませんでした。"
+
+msgid "Nothing on it yet."
+msgstr "まだ何もありません。"
+
+msgid "On your list"
+msgstr "リストにあります"
+
+msgid "Only web addresses"
+msgstr "ウェブアドレスのみ"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Recently added"
+msgstr "最近追加"
+
+msgid "Releasing"
+msgstr "連載中"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Searches AniList and MangaBaka when you look for a series to add"
+msgstr "追加するシリーズを探すときに AniList と MangaBaka を検索します"
+
+msgid "Series you don't have yet. Add them here or from the recommendations at the end of a series page. When one turns up in your library it leaves the list and goes on Plan to read."
+msgstr "まだ持っていないシリーズです。ここか、シリーズページの最後にあるおすすめから追加できます。ライブラリに入ったシリーズはリストから外れ、「読む予定」になります。"
+
+msgid "Sort"
+msgstr "並べ替え"
+
+msgid "Status"
+msgstr "状況"
+
+msgid "Take {title} off the list"
+msgstr "{title} をリストから外す"
+
+msgid "Title"
+msgstr "タイトル"
+
+msgid "Try again"
+msgstr "再試行"
+
+msgid "Volumes"
+msgstr "巻数"
+
+msgid "Want to read"
+msgstr "読みたい"
+
+msgid "Want to read: series you don't have yet, from recommendations or found on AniList and MangaBaka"
+msgstr "読みたい：まだ持っていないシリーズ。おすすめから、または AniList や MangaBaka で見つけたもの"
+
+msgid "{n} chapter"
+msgid_plural "{n} chapters"
+msgstr[0] "{n} 話"
+
+msgid "{n} series on your list"
+msgid_plural "{n} series on your list"
+msgstr[0] "リストに {n} シリーズ"
+
+msgid "{n} volume"
+msgid_plural "{n} volumes"
+msgstr[0] "{n} 巻"
+
+msgid "{site}: an answer of an unexpected shape"
+msgstr "{site}：予期しない形式の応答です"
+
+msgid "{title} is in your library now: on Plan to read"
+msgstr "{title} がライブラリに入りました：「読む予定」に追加"
+
+msgid "{title} is on your Want to read list"
+msgstr "{title} を「読みたい」リストに追加しました"
